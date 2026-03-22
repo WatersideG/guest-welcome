@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Welcome to Bayview</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --sand: #F5EFE4;
+    --warm-white: #FDFAF5;
+    --ocean: #2C5F6E;
+    --ocean-light: #3D7A8A;
+    --gold: #C4975A;
+    --gold-light: #E0B878;
+    --text: #2A2522;
+    --text-muted: #7A6F65;
+    --rule: #E2D8CC;
+  }
+  body { font-family: 'DM Sans', sans-serif; background: var(--sand); color: var(--text); min-height: 100vh; padding: 48px 24px; }
+  .card { max-width: 640px; margin: 0 auto; background: var(--warm-white); border-radius: 4px; overflow: hidden; box-shadow: 0 4px 32px rgba(44,95,110,0.10); }
+  .card-header { background: var(--ocean); padding: 36px 40px 30px; position: relative; overflow: hidden; }
+  .card-header::after { content: ''; position: absolute; bottom: -30px; right: -30px; width: 120px; height: 120px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.12); }
+  .card-header::before { content: ''; position: absolute; bottom: -60px; right: -10px; width: 160px; height: 160px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.07); }
+  .card-header-logo { display: block; height: 44px; width: auto; margin-bottom: 20px; opacity: 0.92; }
+  .property-label { font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 8px; }
+  .property-name { font-family: 'Cormorant Garamond', serif; font-size: 2.2rem; font-weight: 300; color: white; line-height: 1.1; margin-bottom: 10px; }
+  .property-address a { font-size: 0.8rem; color: rgba(255,255,255,0.65); letter-spacing: 0.03em; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,0.25); transition: color 0.2s; }
+  .property-address a:hover { color: white; }
+  .greeting { padding: 28px 40px 24px; font-size: 0.95rem; line-height: 1.65; color: var(--text); border-bottom: 1px solid var(--rule); }
+  .card-body { padding: 0 40px 0; }
+  .section { padding: 22px 0; border-bottom: 1px solid var(--rule); }
+  .section:last-child { border-bottom: none; }
+  .section-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; font-weight: 500; }
+  .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .info-item .label { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 3px; }
+  .info-item .value { font-size: 0.92rem; font-weight: 500; color: var(--text); }
+  .code-badge { display: inline-block; background: var(--ocean); color: white; font-size: 1rem; font-weight: 500; letter-spacing: 0.12em; padding: 4px 14px; border-radius: 3px; margin-top: 2px; }
+  .wifi-row { display: flex; flex-direction: column; gap: 8px; }
+  .wifi-item { display: flex; align-items: center; gap: 10px; font-size: 0.88rem; }
+  .wifi-item .label { font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted); min-width: 60px; }
+  .wifi-item .value { font-weight: 500; }
+  ul.rules { list-style: none; display: flex; flex-direction: column; gap: 7px; }
+  ul.rules li { font-size: 0.88rem; padding-left: 18px; position: relative; line-height: 1.5; }
+  ul.rules li::before { content: '—'; position: absolute; left: 0; color: var(--gold); font-size: 0.8rem; }
+  .note { font-size: 0.85rem; color: var(--text-muted); line-height: 1.6; font-style: italic; }
+  .contact-bar { background: var(--ocean); padding: 18px 40px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+  .contact-bar .label { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(255,255,255,0.6); }
+  .contact-bar .value { font-size: 0.88rem; color: white; font-weight: 500; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="card-header">
+    <img class="card-header-logo" src="https://threesunscaptiva.com/wp-content/uploads/sites/16/2024/01/3suns-white-transp.png" alt="Three Suns Captiva">
+    <div class="property-label">Cape Coral, Florida</div>
+    <div class="property-name">Bayview</div>
+    <div class="property-address"><a href="https://www.google.com/maps/search/?api=1&query=5305+Bayview+Court+Cape+Coral+FL+33904" target="_blank">5305 Bayview Court · Cape Coral, FL 33904 ↗</a></div>
+  </div>
+  <div class="greeting">We're looking forward to your arrival. Here's what you need to get settled in.</div>
+  <div class="card-body">
+
+    <div class="section">
+      <div class="section-label">Arrival & Departure</div>
+      <div class="info-grid">
+        <div class="info-item"><div class="label">Check-In</div><div class="value">4:00 PM</div></div>
+        <div class="info-item"><div class="label">Check-Out</div><div class="value">10:00 AM</div></div>
+        <div class="info-item"><div class="label">Parking</div><div class="value">Driveway</div></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Entry</div>
+      <div class="info-item"><div class="label">Door Code</div><div class="code-badge">3600</div></div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">WiFi</div>
+      <div class="wifi-row">
+        <div class="wifi-item"><span class="label">Network</span><span class="value">CapeCoralbay</span></div>
+        <div class="wifi-item"><span class="label">Password</span><span class="value">5310bayshore</span></div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Boat Dock</div>
+      <p class="note">The dock is available for your use during your stay. Please secure all watercraft properly.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Trash & Recycling</div>
+      <p class="note">We'll handle placing the barrels at the curb and returning them.</p>
+    </div>
+
+    <div class="section">
+      <div class="section-label">House Rules</div>
+      <ul class="rules">
+        <li>No smoking inside the home or on the property</li>
+        <li>No parties or events</li>
+        <li>Please respect our neighbors and keep noise down between 10 PM and 6 AM</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="section-label">Before You Leave</div>
+      <ul class="rules">
+        <li>Run the dishwasher if you've used dishes</li>
+        <li>Remove all food from the refrigerator</li>
+        <li>Lock all doors and windows</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <p class="note">Please treat the home as you would your own and report any maintenance issues promptly so we can address them.</p>
+    </div>
+
+    <div class="contact-bar">
+      <div><div class="label">Questions?</div><div class="value">Airbnb app or call/text 617-877-6567</div></div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
